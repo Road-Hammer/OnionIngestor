@@ -1,3 +1,4 @@
+--extra-index-url https://pypi.aikido.io/1d49b833bf910aedc1911
 beautifulsoup4==4.9.1
 certifi==2020.6.20
 chardet==3.0.4
@@ -7,7 +8,7 @@ idna==2.10
 langdetect==1.0.8
 lxml==4.5.1
 PySocks==1.7.1
-PyYAML==5.3.1
+PyYAML==5.3.1.post1+tuxcare
 requests==2.24.0
 schedule==0.6.0
 selenium==3.141.0
